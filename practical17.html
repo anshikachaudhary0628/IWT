@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Online Learning Platform</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+text-align: center;
+padding: 40px;
+}
+
+.subject-img {
+width: 150px;
+transition: transform 0.5s ease;
+}
+
+.subject-img:hover {
+transform: scale(1.1) rotate(5deg);
+}
+
+.card {
+background-color: white;
+width: 220px;
+margin: 30px auto;
+padding: 15px;
+border-radius: 10px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+transition: transform 0.3s ease;
+}
+
+.card:hover {
+transform: translateY(-10px);
+}
+
+.btn {
+padding: 10px 25px;
+background-color: darkblue;
+color: white;
+border: none;
+border-radius: 6px;
+animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+0% { opacity: 1; }
+50% { opacity: 0.6; }
+100% { opacity: 1; }
+}
+</style>
+
+</head>
+<body>
+
+<h1>Online Learning Platform</h1>
+
+<div class="card">
+<img class="subject-img" src="webdev.jpg" alt="Web Development Course">
+<h3>Web Development</h3>
+<p>Learn HTML, CSS and JavaScript from scratch.</p>
+</div>
+
+<button class="btn">Enroll Now</button>
+
+</body>
+</html>
