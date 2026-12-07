@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<title>Accessible Student Portal</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f9f9f9;
+text-align: center;
+}
+
+header {
+background-color: teal;
+color: white;
+padding: 15px;
+}
+
+label {
+font-weight: bold;
+}
+
+input {
+padding: 6px;
+margin: 5px 0;
+}
+
+button {
+padding: 8px 16px;
+background-color: teal;
+color: white;
+border: none;
+border-radius: 5px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Student Portal</h1>
+</header>
+
+<nav aria-label="Main Navigation">
+<a href="#home" tabindex="1">Home</a> |
+<a href="#about" tabindex="2">About</a>
+</nav>
+
+<main>
+<section id="home">
+<h2>Welcome</h2>
+<img src="campus.jpg" alt="View of college campus main building" width="300">
+</section>
+
+<section>
+<h2>Contact Form</h2>
+<form>
+<label for="uname">Full Name:</label><br>
+<input type="text" id="uname" name="uname" aria-required="true"><br>
+
+<label for="umail">Email Address:</label><br>
+<input type="email" id="umail" name="umail" aria-required="true"><br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Student Portal</p>
+</footer>
+
+</body>
+</html>

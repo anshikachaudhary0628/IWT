@@ -1,0 +1,5 @@
+Aim: To create a college/student portal webpage with a well-organized navigation menu, structured content sections, buttons, forms, and feedback messages applying basic UI/UX principles.
+Tools/Technology: VS Code, HTML5, CSS3, Web Browser
+Description: A portal-style webpage is designed with a clear navigation menu and organized sections, focusing on consistency and ease of use for the end user.
+Concept Used: UI/UX design principles, navigation structure, forms
+How to Run: Open the .html file in a browser and navigate through the different sections and menu links.

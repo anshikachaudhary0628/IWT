@@ -1,0 +1,5 @@
+Aim: To create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+Tools/Technology: VS Code, HTML5, CSS3, Web Browser
+Description: The same webpage content is styled using three different CSS methods to understand how each one is applied and when to use it.
+Concept Used: Inline, internal, and external CSS; selectors, units, typography
+How to Run: Open the .html file in a browser; ensure the linked external style.css file is in the same folder.

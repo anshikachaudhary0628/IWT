@@ -1,0 +1,5 @@
+Aim: To improve the college/student webpage by implementing accessible form controls, alternative text, keyboard-friendly navigation, and other accessibility features.
+Tools/Technology: VS Code, HTML5, Web Browser
+Description: The existing webpage is enhanced so that it can be used comfortably by a wider range of users, including those using screen readers or keyboard-only navigation.
+Concept Used: Web accessibility (alt text, labels, ARIA, keyboard navigation)
+How to Run: Open the .html file in a browser and test navigation using only the Tab and Enter keys.

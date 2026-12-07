@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>CSS Types Demo</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+background-color: #eef2f7;
+padding: 20px;
+}
+
+h1 {
+color: darkblue;
+}
+
+p {
+font-size: 17px;
+padding: 10px;
+margin: 15px auto;
+width: 60%;
+border-radius: 6px;
+}
+</style>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Types of CSS Demo</h1>
+
+<p style="background-color:lightgreen; color:darkgreen; font-weight:bold;">
+This paragraph uses Inline CSS (style written directly inside the tag).
+</p>
+
+<p style="background-color:#fff3cd; color:#333;">
+This paragraph uses Internal CSS (style written inside the style tag in head section).
+</p>
+
+<p class="external">
+This paragraph uses External CSS (style written in a separate style.css file).
+</p>
+
+</body>
+</html>
+
+style.css
+
+.external {
+background-color: #d1ecf1;
+color: #0c5460;
+font-style: italic;
+}

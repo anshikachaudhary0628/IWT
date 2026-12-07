@@ -1,0 +1,9 @@
+Aim: To prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Tools/Technology: VS Code, HTML5, Web Browser
+
+Description: The webpage is optimized with meta information, a favicon, and proper heading structure to improve its presentation and search engine readability.
+
+Concept Used: Meta tags, favicon, SEO basics, heading hierarchy
+
+How to Run: Open the .html file in a browser and check the page title and favicon displayed on the browser tab.
