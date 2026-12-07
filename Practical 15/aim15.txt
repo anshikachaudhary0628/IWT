@@ -1,0 +1,5 @@
+Aim: To create a responsive webpage for a news portal using viewport units, relative units, breakpoints, and media queries so it works across mobile, tablet, and desktop screens.
+Tools/Technology: VS Code, HTML5, CSS3, Web Browser
+Description: The news portal layout changes automatically depending on the screen size, ensuring a good user experience on all devices.
+Concept Used: Media queries, relative and viewport units, breakpoints
+How to Run: Open the .html file in a browser and test different screen sizes using the device toolbar in Developer Tools.

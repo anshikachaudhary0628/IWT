@@ -1,0 +1,5 @@
+Aim: To develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+Tools/Technology: VS Code, HTML5, CSS3, Web Browser
+Description: Visual effects like scaling, rotation, smooth property changes, and looping animations are added to make the interface more engaging.
+Concept Used: CSS transform, transition, @keyframes animation
+How to Run: Open the .html file in a browser and interact with (hover/click) the elements to view the effects.

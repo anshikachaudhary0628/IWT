@@ -1,0 +1,5 @@
+Aim: To develop a webpage with pseudo-classes and pseudo-elements, using ::before and ::after to insert decorative or functional content without modifying the HTML.
+Tools/Technology: VS Code, HTML5, CSS3, Web Browser
+Description: Interactive and decorative effects are added to elements based on their state (like hover) and using content generated purely through CSS.
+Concept Used: Pseudo-classes (:hover, :nth-child) and pseudo-elements (::before, ::after)
+How to Run: Open the .html file in a browser and hover over the styled elements to see the effects.

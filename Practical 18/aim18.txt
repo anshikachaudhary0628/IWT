@@ -1,0 +1,5 @@
+Aim: To develop a webpage layout using the Bootstrap Grid System and Utility Classes.
+Tools/Technology: VS Code, HTML5, Bootstrap (CDN), Web Browser
+Description: The webpage content is arranged into a responsive grid structure using Bootstrap's ready-made classes instead of writing custom CSS.
+Concept Used: Bootstrap grid system, utility classes
+How to Run: Link the Bootstrap CDN in the HTML file's head section, then open the file in a browser.
