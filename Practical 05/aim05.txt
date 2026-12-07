@@ -1,0 +1,9 @@
+Aim: To create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Tools/Technology: VS Code, HTML5, Web Browser
+
+Description: The webpage showcases a college event using embedded images, background or event audio, and a video clip with playback controls.
+
+Concept Used: HTML5 media elements (img, audio, video) and their attributes
+
+How to Run: Open the .html file in a browser and test the audio/video playback using the controls.

@@ -1,0 +1,9 @@
+Aim: To create an HTML5 form for an online student registration portal using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Tools/Technology: VS Code, HTML5, Web Browser
+
+Description: A registration form is built to collect student details using different types of input controls for a complete data collection experience.
+
+Concept Used: HTML form elements and input types
+
+How to Run: Open the .html file in a browser, fill in the form fields, and click submit to test functionality.

@@ -1,0 +1,9 @@
+Aim: To enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other attributes.
+
+Tools/Technology: VS Code, HTML5, Web Browser
+
+Description: Validation rules are added to the existing registration form so that incorrect or incomplete data cannot be submitted.
+
+Concept Used: HTML5 form validation attributes
+
+How to Run: Open the form in a browser and try submitting it with empty fields or invalid formats to see validation messages.
