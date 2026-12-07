@@ -1,0 +1,5 @@
+Aim: To build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+Tools/Technology: VS Code, HTML5, Bootstrap (CDN), Web Browser
+Description: A complete portal interface is built quickly by combining several ready-made Bootstrap components for a professional look.
+Concept Used: Bootstrap Navbar, forms, buttons, cards, grid system
+How to Run: Link the Bootstrap CDN in the HTML file, then open the file in a browser and resize the window to check responsiveness.

@@ -1,0 +1,5 @@
+Aim: To test a responsive college event webpage across different browsers and screen sizes, and optimize its images, CSS, and media resources to improve loading performance.
+Tools/Technology: VS Code, Multiple Browsers, Browser Developer Tools
+Description: The webpage is checked for compatibility issues on different browsers/devices, and its resources are optimized to make it load faster.
+Concept Used: Cross-browser testing, performance optimization
+How to Run: Open the page in different browsers, use the Network tab in Developer Tools to check load time before and after optimization.

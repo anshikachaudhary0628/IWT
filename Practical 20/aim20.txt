@@ -1,0 +1,5 @@
+Aim: To identify and correct misaligned elements, broken links, and HTML/CSS errors in a college website using Browser Developer Tools, and validate the corrected code.
+Tools/Technology: VS Code, Web Browser, Browser Developer Tools, W3C Validator
+Description: An existing faulty webpage is debugged and fixed, then checked using an online validator to confirm the code follows proper standards.
+Concept Used: Debugging, HTML/CSS validation
+How to Run: Open the page, inspect errors using F12, fix the code in VS Code, then validate it on the W3C Validator website.
