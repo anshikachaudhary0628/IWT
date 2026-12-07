@@ -1,0 +1,5 @@
+Aim: To perform maintenance of the deployed website by updating content, fixing broken links, validating HTML/CSS, and verifying accessibility and responsiveness.
+Tools/Technology: VS Code, GitHub, W3C Validator, Web Browser
+Description: The live website is reviewed and updated to keep its content accurate and its code and accessibility up to standard.
+Concept Used: Website maintenance, code validation, accessibility testing
+How to Run: Edit the files locally, push the changes to GitHub, and verify the updates on the live site.

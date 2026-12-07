@@ -1,0 +1,5 @@
+Aim: To deploy a tested and optimized static website on GitHub Pages.
+Tools/Technology: GitHub account, Git/GitHub Desktop, Web Browser
+Description: The completed website files are uploaded to a GitHub repository and published online using GitHub's free hosting service.
+Concept Used: Version control, static website hosting
+How to Run: Create a repository, upload the website files, enable GitHub Pages in Settings, and open the generated live URL.

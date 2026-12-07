@@ -1,0 +1,5 @@
+Aim: To develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+Tools/Technology: VS Code, HTML5, CSS3, Bootstrap, GitHub
+Description: A full website is built from scratch using all the concepts learned throughout the course, then tested, optimized, and hosted live.
+Concept Used: Integration of HTML, CSS, Bootstrap, performance optimization, deployment
+How to Run: Build and test the site locally, then push the final files to GitHub and enable GitHub Pages to host it live.
