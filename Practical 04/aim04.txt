@@ -1,0 +1,9 @@
+Aim: To develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Tools/Technology: VS Code, HTML5, Web Browser
+
+Description: Course details and schedules are displayed using properly structured lists and tables, along with links for navigation between sections.
+
+Concept Used: HTML lists, nested lists, tables, hyperlinks
+
+How to Run: Open the saved .html file in a browser and click the navigation links to verify functionality.

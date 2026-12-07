@@ -1,0 +1,9 @@
+Aim: To create a basic HTML5 webpage for a personal profile demonstrating document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Tools/Technology: VS Code, HTML5, Web Browser
+
+Description: A simple personal profile page is created showing proper use of HTML tags for headings, paragraphs, formatted text, comments, and links to other pages.
+
+Concept Used: HTML document structure, text formatting tags, hyperlinks
+
+How to Run: Save the file as index.html and open it directly in any web browser to view the output.

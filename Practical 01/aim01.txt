@@ -1,0 +1,8 @@
+Aim: To understand Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Tools/Technology: Web Browser (Chrome/Edge/Firefox), Browser Developer Tools
+
+Description: This experiment explains how a client (browser) sends requests to a server and how the server responds back with data, which the browser then renders as a webpage.
+
+Concept Used: Client-Server model, HTTP protocol, request-response cycle
+
+How to Run: Open any website in the browser, press F12 to open Developer Tools, go to the Network tab, reload the page, and observe the list of requests and their responses.

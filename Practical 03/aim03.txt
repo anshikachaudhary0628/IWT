@@ -1,0 +1,9 @@
+Aim: To build a department webpage using semantic HTML5 elements such as header, nav, section, article, aside, and footer.
+
+Tools/Technology: VS Code, HTML5, Web Browser
+
+Description: The webpage is structured using meaningful semantic tags instead of generic divs, making the content more organized and easier to understand.
+
+Concept Used: Semantic HTML5 elements
+
+How to Run: Save the file with a .html extension and open it in a browser to check the layout.
