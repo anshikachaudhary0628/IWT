@@ -1,0 +1,5 @@
+Aim: To design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+Tools/Technology: VS Code, HTML5, CSS3, Web Browser
+Description: A card-style UI component is designed to practice spacing and sizing properties that control how elements are displayed on the page.
+Concept Used: CSS Box Model, box-sizing property
+How to Run: Open the .html file in a browser to view the styled card layout.

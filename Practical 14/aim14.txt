@@ -1,0 +1,5 @@
+Aim: To develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+Tools/Technology: VS Code, HTML5, CSS3, Web Browser
+Description: A menu/catalogue layout is built where items automatically adjust their position and size based on the available screen space.
+Concept Used: CSS Flexbox (flex-direction, flex-wrap, alignment properties)
+How to Run: Open the .html file in a browser and resize the window to see the items rearrange.

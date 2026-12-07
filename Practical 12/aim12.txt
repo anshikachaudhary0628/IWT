@@ -1,0 +1,5 @@
+Aim: To create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity and inheritance.
+Tools/Technology: VS Code, HTML5, CSS3, Web Browser
+Description: Different CSS selector types are applied to a student profile page to study how styling rules are prioritized and inherited.
+Concept Used: CSS selectors, specificity, inheritance
+How to Run: Open the .html file in a browser and observe which styles are applied where.
